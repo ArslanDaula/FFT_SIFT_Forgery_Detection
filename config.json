@@ -1,0 +1,9 @@
+{
+    "D0": 280,
+    "order": 2,
+    "ratio_thresh": 0.2,
+    "dbscan_eps": 15,
+    "dbscan_minpts": 5,
+    "ransac_reproj_thresh": 2.0,
+    "ransac_max_iters": 1000
+}
